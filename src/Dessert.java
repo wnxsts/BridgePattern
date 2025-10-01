@@ -1,5 +1,5 @@
 abstract class Dessert {
-    protected final Topping topping; // «мост» — has-a ссылка на реализацию
+    protected final Topping topping; 
 
     protected Dessert(Topping topping) {
         this.topping = topping;
